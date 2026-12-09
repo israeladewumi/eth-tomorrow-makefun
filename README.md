@@ -4,54 +4,26 @@
 [![rank](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4/israeladewumi/eth-tomorrow-makefun/rank.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4)
 [![reward](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4/israeladewumi/eth-tomorrow-makefun/reward.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4)
 
-This repository holds a one-call entry for the make.fun contest
-"ETH Tomorrow: Sharpest Price Call Wins". Running the program
-writes a single bearish ETH call for the next trading day, with
-its catalyst and exact invalidation in the same two sentences.
+
+
+A make.fun bounty entry: one sharp ETH price call for tomorrow, at most 240 characters, built from live Kraken ETH/USD data fetched 2026-12-09T08:32Z (spot 1441.77).
 
 ## The call
 
-Bearish. ETH was capped at $1,467.20 on Dec 8 after Dec 7
-rejected $1,518.35, with the daily range compressing to 43.40
-into the FOMC. The call has ETH holding above $1,423.80 into
-the Wed 19:00Z FOMC decision, then a hawkish 25bp hike and
-dots breaking $1,423.80. The measured 94.55 leg
-($1,518.35 to $1,423.80) projects a flush to $1,329.25 and a
-close at $1,341.10. The call is invalid above $1,519.
+> Bearish ETH tomorrow: capped $1,444.31 below Dec 8 high $1,465.99, Wed 19:00Z FOMC 25bp hike and hawkish dots break $1,401.45, projecting $1,401.45-$60.55=$1,340.90 flush, closing $1,371.46. Invalid above $1,465.99.
 
-Two independent routes converge on the flush low: the measured
-leg gives $1,329.25, and the Dec 8 cap minus the Dec 6 range
-($1,467.20 - 137.70) gives $1,329.50, a $0.25 difference. Both
-land just above the Dec 6 low of $1,327.04. The close adds 40%
-of Dec 8's $29.62 close-off-low to the flush low, a modest
-post-flush bounce. The single invalidation, $1,519, sits just
-above the rejected Dec 7 high.
+## Why this call
 
-## Inputs
+Lower highs and lower lows with contracting daily ranges (138.30, 105.36, 60.55) into tonight's 19:00Z FOMC. The flush target is derived two ways that agree to 1.95 (today's low minus Dec 8's range; today's high minus Dec 7's range), and the close two ways that agree to 0.28, with no assumed bounce fraction. Invalidation is the Dec 8 high itself: reclaiming it breaks the lower-high thesis. The first entry's trigger premise was already broken live, so this call replaces it on fresh numbers.
 
-Live inputs fetched 2026-12-09 00:01 UTC (Finnhub, ETH/USDT
-Binance): spot 1430.17; Dec 8 O1442.95 H1467.20 L1423.80
-C1453.42; Dec 7 H1518.35, range 101.52; Dec 6 L1327.04, range
-137.70. The FOMC meets Dec 8-9 with the decision Wed 9 Dec at
-about 19:00Z; futures price a 25bp hike to 4.00-4.25% as near
-certain, with hawkish dots the risk.
+## Run
 
-## Running it locally
+```sh
+python3 main.py
+```
 
-Execute the entry script with Python 3 from the repository root:
+Writes the call to `/output/entry.txt` and prints it. The program asserts the 240-character gate, the price ladder, and the route convergence before writing.
 
-    python3 main.py
+## License
 
-The program derives every level from named constants, asserts
-the output is plain ASCII of 1-240 characters in exactly two
-sentences with an ordered level ladder and converging routes,
-and writes UTF-8 text to `/output/entry.txt` (or to the path in
-`ENTRY_OUT` when set, falling back to `./entry.txt` if the
-output directory is not writable). There is no randomness, no
-network access, and no clock reading, so every run yields the
-same bytes.
-
-## Licence terms
-
-Released under the MIT licence; see the accompanying licence
-file for the full wording of the permission grant.
+MIT. See `LICENSE`.

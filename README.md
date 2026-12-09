@@ -1,8 +1,8 @@
 # ETH Tomorrow — make.fun entry (v2)
 
-[![Last commit](https://img.shields.io/github/last-commit/israeladewumi/eth-tomorrow-makefun)](https://github.com/israeladewumi/eth-tomorrow-makefun/commits)
-[![License: MIT](https://img.shields.io/github/license/israeladewumi/eth-tomorrow-makefun)](https://github.com/israeladewumi/eth-tomorrow-makefun/blob/main/LICENSE)
-[![Repo size](https://img.shields.io/github/repo-size/israeladewumi/eth-tomorrow-makefun)](https://github.com/israeladewumi/eth-tomorrow-makefun)
+[![make.fun · u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4)
+[![rank](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4/israeladewumi/eth-tomorrow-makefun/rank.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4)
+[![reward](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4/israeladewumi/eth-tomorrow-makefun/reward.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4)
 
 Entry for the make.fun bounty **ETH Tomorrow: Sharpest Price Call Wins**
 (`u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4`):

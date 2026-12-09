@@ -24,9 +24,9 @@ ROUTE_B = SUPPORT - (DEC8_HIGH - SUPPORT)             # 1336.91
 TARGET = round((ROUTE_A + ROUTE_B) / 2)               # 1338
 
 CALL = (
-    "Bearish ETH into Wed 19:00Z FOMC: lower highs $1,516.96, $1,465.99, "
-    "$1,444.31 press $1,401.45 support; hawkish dots break it to a "
-    "$1,338 close. Invalid above $1,465.99."
+    "Bearish ETH tonight into Wed 19:00Z FOMC: lower highs $1,516.96, "
+    "$1,465.99, $1,444.31 press $1,401.45 support; a hawkish dot plot "
+    "breaks it to a $1,338 close. Invalid above $1,465.99."
 )
 
 INVALIDATION = DEC8_HIGH  # reclaiming the Dec 8 high breaks the lower-highs sequence
@@ -59,9 +59,15 @@ def validate_call(text):
         "two_sentences_max": 1 <= count_sentences(text) <= 2,
         "one_direction": ("Bearish" in text) != ("Bullish" in text),
         "exact_invalidation": "Invalid above $1,465.99." in text,
-        "checkable_catalyst": "19:00Z FOMC" in text and "dots" in text,
+        "checkable_catalyst": "19:00Z FOMC" in text and "dot plot" in text,
         "routes_converge": abs(ROUTE_A - ROUTE_B) <= 5.0,
         "target_matches_routes": abs(TARGET - ROUTE_A) <= 5.0,
+        # Consistency: target below support; invalidation above spot build
+        # level and below the Dec 7 rejection high, so reaching it breaks
+        # the lower-highs sequence and genuinely kills the bearish call.
+        "target_below_support": TARGET < SUPPORT,
+        "invalidation_kills_thesis": DEC9_HIGH < INVALIDATION < DEC7_HIGH,
+        "lower_highs_descend": DEC7_HIGH > DEC8_HIGH > DEC9_HIGH,
     }
     return checks
 
